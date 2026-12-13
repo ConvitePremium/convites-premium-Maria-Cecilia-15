@@ -24,7 +24,7 @@ window.CONFIG = {
   // Nome do aniversariante. Aparece no título da aba do navegador e nos
   // textos automáticos do convite.
   nome: "Maria Cecília",
-  telaCheia: true,
+  telaCheia: false,
 
   // ----- WHATSAPP (CONFIRMAR PRESENÇA) -----------------------------------
   // numero: DDI + DDD + número, SÓ DÍGITOS (sem +, espaço, parênteses ou traço).
